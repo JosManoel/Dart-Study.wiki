@@ -6,7 +6,7 @@ A navegação pelo conteúdo pode ser realizada de diversas formas, mas a princi
 
 No entanto, apesar de está sinalizado como concluído, um artigo ainda pode sofrer algumas mudanças, conforme o autor julgue necessário, seja para corrigir algum erro ou para acrescentar um novo conteúdo ao material, conforme a linguagem Dart sofre atualizações. Deste modo, é fortemente indicado que o leitor complemente o seu estudo com as matérias e fontes compartilhadas no espaço de "_📚 Leitura e links recomendados_".
 
-## <img src="https://raw.githubusercontent.com/JosManoel/Dart-Study/main/images/icons/dart.png" width = "22"> Onde acessar o exercício no DartPad?
+## <img src="https://raw.githubusercontent.com/JosManoel/Dart-Study/main/images/icons/dart.png" width = "22"> Acesso ao exercício no DartPad
 
 O acesso ao exercício no DartPad pode ser realizado de duas maneiras: sendo a primeira delas através de um [link comum](https://dartpad.dev/?), indicado pelo autor, ou atráves do shield do DartPad, que pode ser obtido no Dart Study Studio, para utilização em seu artigo. O shield do DartPad possui uma aparência semelhante aos gerados em sites como o [Shields.io](https://shields.io/category/activity). Recomendamos que está opção seja preferencialmente utilizada ao produzir um artigo, dado que oferece maior destaque ao acesso do exercício no DartPad.
 
