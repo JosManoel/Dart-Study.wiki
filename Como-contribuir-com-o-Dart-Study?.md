@@ -47,8 +47,16 @@ Todos os artigos presentes no Dart Study são indexados no espaço "_🧮 Tópic
 
 ## <img src="https://raw.githubusercontent.com/JosManoel/Dart-Study/main/images/icons/dart.png" width = "22"> Artigos com múltiplos autores
 
+Caso o autor escolha desenvolver um artigo em conjunto com outros desenvolvedores, o mesmo deve ser feito a partir de um único fork, para evitar possíveis conflitos entre a versões, com os outros autores criando forks a partir do "autor principal". Deste modo, o fluxo de trabalho deve ser semelhante a isto:
 
+<img src="https://github.com/JosManoel/Dart-Study/blob/main/images/repo_flow.png" width = "256px">
+
+> Este método não se aplica a contribuição em artigos já finalizados. Para mais informações, retorne ao "Contribuindo com artigos já existentes!".
 
 ## <img src="https://raw.githubusercontent.com/JosManoel/Dart-Study/main/images/icons/dart.png" width = "22"> Armazenamento de imagens, animações e outros elementos
 
+Para manter a organização do repositório, a hospedagem de imagens utilizadas no artigo, seja para banners, shields ou para exemplificar os temas abordados não será permitida. A pasta "images", presente no Dart Study, foi criada apenas para comportar alguns itens iniciais, como os banners e shields utilizados no arquivo "Template.md", ficando proibida a sua modificação ou adição de novos arquivos, estando sujeito a rejeição da sua pull request. 
 
+Dito isto, para armazenar as imagens necessárias, é fortemente aconselhado o uso de serviços de armazenamento de imagens para hospedar todo o material necessário. A escolha do serviço fica a seu critério, mas é sugerido o uso do [imgur](https://imgur.com/), que é gratuito e não necessita de uma conta para ser utilizado.
+
+* Ir para o [imgur](https://imgur.com/).
